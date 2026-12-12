@@ -1,9 +1,9 @@
 # NAME: Emby
 # CLIENT: QuantumultX
-# UPDATED: 2026-12-11 17:20:33
-# HOST-SUFFIX: 19
+# UPDATED: 2026-12-12 17:51:35
+# HOST-SUFFIX: 20
 # IP-CIDR: 1
-# TOTAL: 20
+# TOTAL: 21
 HOST-SUFFIX,as174.de,Emby
 HOST-SUFFIX,bangumi.ca,Emby
 HOST-SUFFIX,bili.rip,Emby
@@ -16,6 +16,7 @@ HOST-SUFFIX,micu.hk,Emby
 HOST-SUFFIX,nijigem.by,Emby
 HOST-SUFFIX,stentvessel.xyz,Emby
 HOST-SUFFIX,uhdnow.com,Emby
+HOST-SUFFIX,vegatela.com,Emby
 HOST-SUFFIX,xxlb.net,Emby
 HOST-SUFFIX,yusen.cc.cd,Emby
 HOST-SUFFIX,yusen.cyou,Emby
